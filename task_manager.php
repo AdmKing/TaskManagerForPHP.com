@@ -1,4 +1,6 @@
 <?php
+
+  <!-- This is code written to practice how to take in input -->
   echo "What is your name?".PHP_EOL;
   $name = trim(fgets(STDIN));
 
